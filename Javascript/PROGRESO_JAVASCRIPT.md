@@ -18,7 +18,7 @@ No sustituye a los archivos `BLOQUE_X_..._CONTEXT.md`; resume el estado global y
 
 ## Estado global verificado
 
-Fecha de revisión del estado físico original: **2026-09-21**. Nota de progreso externo añadida el **2026-11-29**.
+Fecha de revisión del estado físico original: **2026-09-21**. Nota de progreso de LeetCode actualizada el **2026-12-13**.
 
 - Archivos `.js` presentes físicamente en la carpeta `Javascript`: **195**.
 - Distribución física: Bloque 1 = 49, Bloque 2 = 88, Bloque 3 = 11, Bloque 4 = 5, Bloque 5 = 2, Bloque 6 = 40.
@@ -28,7 +28,7 @@ Fecha de revisión del estado físico original: **2026-09-21**. Nota de progreso
 - Bloque 6: **en progreso; ejercicios 01–40 trabajados**.
 - En la carpeta actual del Bloque 6 existen físicamente los archivos `01–40`; los ejercicios `12–40` trabajados y corregidos en conversación ya están guardados como `.js`.
 - Último ejercicio completado dentro del itinerario Javascript: **Bloque 6, ejercicio 40 — reusable API request helper**.
-- Siguiente ejercicio al retomar este itinerario: **Bloque 6, ejercicio 41**. El foco actual general es LeetCode; consultar `../PROGRESO_PRACTICE.md`.
+- Siguiente ejercicio al retomar este itinerario: **Bloque 6, ejercicio 41**. El foco actual general es LeetCode (#1456 pendiente); consultar `../PROGRESO_PRACTICE.md`.
 - Nivel actual aproximado: **intermedio inicial**, con una base sólida para nivel junior en lógica, transformación de datos y asincronía práctica.
 
 ---
@@ -157,12 +157,15 @@ Leer `BLOQUE_3_TRANSFORMACION_DE_DATOS_CONTEXT.md` para detalle.
 - early return;
 - O(n) time y O(1)/O(n) space según patrón.
 
-## Pendiente
+## Práctica posterior en LeetCode (13-12-2026)
+
+Se han trabajado 32 problemas (27 Easy, 5 Medium) en JavaScript y TypeScript, incluidos búsqueda binaria, stacks, Two Pointers de lectura/escritura, Sliding Window fija y variable, Map/Set y Linked Lists. Esto no modifica el recuento ni el punto de retorno del Bloque 4. Consultar [Leetcode/README.md](../Leetcode/README.md) antes de proponer estos patrones como nuevos. Último #904; siguiente #1456.
+
+## Pendiente en este bloque específico
 
 - revisión del contrato booleano de `01-same-frequency.js`;
-- sliding window;
-- binary search;
-- stacks/queues y otros patrones.
+- integrar los patrones ya practicados en LeetCode cuando se retome este bloque;
+- colas y otros patrones no trabajados en este itinerario.
 
 Si se retoma, continuar desde el ejercicio **06**.
 
@@ -383,7 +386,7 @@ No empezar este bloque automáticamente mientras Marc quiera continuar el Bloque
    - explicación;
    - Time Complexity;
    - Space Complexity;
-   - preferiblemente en inglés.
+   - íntegramente en inglés.
 5. Subir el nivel progresivamente.
 6. Si un concepto cuesta, consolidarlo antes de añadir demasiadas ideas nuevas.
 7. No repetir ejercicios literalmente salvo que Marc pida repaso.
@@ -434,7 +437,7 @@ No incluir la solución ni pistas dentro del código inicial salvo que sean impr
 
 # Cómo debe usar un LLM estos documentos
 
-## Para continuar el trabajo actual
+## Para retomar el itinerario JavaScript (actualmente pausado)
 
 1. Leer `PROGRESO_JAVASCRIPT.md`.
 2. Leer `BLOQUE_6_JAVASCRIPT_ASINCRONO_CONTEXT.md`.
