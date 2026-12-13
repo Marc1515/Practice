@@ -8,7 +8,7 @@ La ruta es orientativa y puede modificarse según el progreso demostrado y las n
 
 ## Estado actual
 
-**Foco de práctica activo (29-11-2026): algoritmos de entrevistas mediante LeetCode, en JavaScript y TypeScript.** 14 ejercicios Easy resueltos en conversación, con al menos una solución correcta en ambos lenguajes; los cinco primeros están presentes en el ZIP. Último: #070 Climbing Stairs (TS iterativa pendiente, aplazada). Recursividad pendiente de consolidación; el alumno quiere cambiar de tema y retomarla en el futuro. Consultar [LeetCode](Leetcode/README.md) y [Progreso general](PROGRESO_PRACTICE.md).
+**Foco de práctica activo (13-12-2026): algoritmos de entrevistas mediante LeetCode, en JavaScript y TypeScript.** 32 problemas completados (27 Easy y 5 Medium), con 64 archivos de solución presentes en GitHub. Último: #904 Fruit Into Baskets. Siguiente: #1456 Maximum Number of Vowels in a Substring of Given Length, ejercicio 33, primer intento JS pendiente. Recursividad y variante iterativa TS de #070 aplazadas. Consultar [LeetCode](Leetcode/README.md) y [Progreso general](PROGRESO_PRACTICE.md).
 
 La fase de React + TypeScript de este roadmap queda **pausada**, no cancelada. React se detuvo después del Ejercicio 4 del Bloque 8.
 
@@ -48,16 +48,17 @@ La práctica avanzada de custom hooks (`useDebounce`, `useFetchUser`, composici�
 
 ## Pista paralela — algoritmos y entrevistas
 
-- 14 ejercicios LeetCode Easy resueltos en conversación; 5 con archivos JS y TS presentes en el ZIP. Patrones: Hash Map, Two Pointers, Frequency Counting, Stack, Binary Search, Sliding Window, Set, Linked Lists, recursión, memoización y Bottom-Up.
-- Siguiente: otro Easy iterativo; propuesta no iniciada #026 Remove Duplicates from Sorted Array. No subir a Medium todavía.
+- 32 problemas LeetCode en JS y TS. Patrones: Hash Map, Set, Two Pointers, Frequency Counting, Stack, Binary Search, Sliding Window fija y variable, Linked Lists, recorridos de strings, recursión, memoización y Bottom-Up.
+- Siguiente: #1456 (Medium), ventana fija. Consolidar patrones antes de subir dificultad; combinar nuevos ejercicios con repasos sin pistas de ejercicios previos. Reforzar invariantes, orden de actualización de punteros y detección de casos límite.
 - Repaso futuro: Call Stack, variables locales, propagación de retornos y recursión ramificada. Aplazar árboles recursivos hasta reforzar estos conceptos; no exigir la variante iterativa TS de #070 ahora.
-- Codewars *Simple Pig Latin* practicado en conversación; el ZIP contiene su README, pero no soluciones.
+- Codewars *Simple Pig Latin* practicado en conversación; el listado inicial del repositorio contiene su README, pero no soluciones.
 - Esta pista es paralela al roadmap Full Stack; **no implica que las fases de backend u otras tecnologías ya se hayan iniciado**.
 
 ## Historial y continuidad
 
 - [JavaScript](Javascript/PROGRESO_JAVASCRIPT.md) conserva su estado y punto de retorno.
 - [TypeScript](TypeScript/PROGRESO_TYPESCRIPT.md) conserva los Bloques 1–6 completados y el Bloque 7 pausado tras siete ejercicios.
+- [Testing](Testing/PROGRESO_TESTING.md) conserva la práctica de fundamentos de Vitest; pausado durante el foco de algoritmos.
 - [React](React/PROGRESO_REACT.md) era la tecnología que se estaba practicando y queda pausado temporalmente. Los Bloques 1–7 están completados y el Bloque 8 está parcialmente completado con 4 ejercicios; total React: 53 ejercicios. Continuación: React → Bloque 8 → Context API → Ejercicio 5 → `useAuth.ts`.
 
 ## Criterios de progresión
