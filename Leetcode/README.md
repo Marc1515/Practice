@@ -4,41 +4,70 @@
 
 Preparación gradual para pruebas técnicas. Resolver primero en JavaScript y después en TypeScript, priorizando comprensión del patrón, casos límite, legibilidad y complejidad. No entregar soluciones completas salvo petición explícita (`dame la respuesta`). Revisar cada intento con pistas progresivas; al completar, añadir explicación en inglés y Time/Space Complexity en un único comentario `/** ... */` copiable.
 
-## Estructura real del ZIP revisado (29-11-2026)
+## Estructura del repositorio (13-12-2026)
 
 - `01-easy/<id>-<slug>/solution.js` y `solution.ts`.
-- `02-medium/` y `03-hard/` existen pero están vacías.
-- Identificadores originales de LeetCode con tres dígitos (`001`, `009`, `070`, `509`).
-- El ZIP contiene únicamente las soluciones JS y TS de los cinco primeros ejercicios. Los ejercicios posteriores se revisaron en conversación; no afirmar que sus archivos ya están guardados ni que se ejecutaron o fueron aceptados por LeetCode.
+- `02-medium/<id>-<slug>/solution.js` y `solution.ts`.
+- Identificadores originales de LeetCode, con ceros iniciales cuando corresponde.
+- Se han comprobado los 64 archivos de solución (32 problemas, JS y TS) en el primer commit de GitHub. Las soluciones se han revisado en conversación; la presencia de archivos no demuestra que todos se hayan ejecutado ni que hayan sido aceptados por LeetCode.
 
 ## Progreso de ejercicios (orden de estudio)
 
-| Orden | ID | Ejercicio | Patrón | JavaScript | TypeScript | Tiempo | Espacio | Archivos en ZIP |
+| Orden | ID | Ejercicio | Patrón | JavaScript | TypeScript | Tiempo | Espacio | Archivos en GitHub |
 |---:|---|---|---|---|---|---|---|---|
 | 1 | 001 | Two Sum | Map / complementos | Hecho | Hecho | O(n) promedio | O(n) | JS y TS |
 | 2 | 020 | Valid Parentheses | Stack (LIFO) | Hecho | Hecho | O(n) | O(n) | JS y TS |
 | 3 | 125 | Valid Palindrome | Two Pointers | Hecho | Hecho | O(n) | O(1) | JS y TS |
 | 4 | 242 | Valid Anagram | Frequency Map | Hecho | Hecho | O(n) promedio | O(1), alfabeto fijo | JS y TS |
 | 5 | 704 | Binary Search | Intervalo left/right/mid | Hecho | Hecho | O(log n) | O(1) | JS y TS |
-| 6 | 643 | Maximum Average Subarray I | Sliding Window fijo | Hecho | Hecho | O(n) | O(1) | No presentes |
-| 7 | 009 | Palindrome Number | Inversión aritmética | Hecho | Hecho | O(d), d = dígitos | O(1) | No presentes |
-| 8 | 121 | Best Time to Buy and Sell Stock | Mínimo y beneficio acumulados | Hecho | Hecho | O(n) | O(1) | No presentes |
-| 9 | 217 | Contains Duplicate | Set / early return | Hecho | Hecho | O(n) promedio | O(n) | No presentes |
-| 10 | 206 | Reverse Linked List | Referencias / iteración | Hecho | Hecho | O(n) | O(1) | No presentes |
-| 11 | 876 | Middle of the Linked List | Slow/Fast Pointers | Hecho | Hecho | O(n) | O(1) | No presentes |
-| 12 | 141 | Linked List Cycle | Floyd / identidad de referencias | Hecho | Hecho | O(n) | O(1) | No presentes |
-| 13 | 509 | Fibonacci Number | Recursión / memoización / Bottom-Up | Recursión y memoización | Memoización y Bottom-Up | O(n) iterativo | O(1) iterativo | No presentes |
-| 14 | 070 | Climbing Stairs | Memoización / Bottom-Up | Memoización y Bottom-Up | Memoización hecha; iterativa pendiente | O(n) iterativo | O(1) iterativo | No presentes |
+| 6 | 643 | Maximum Average Subarray I | Sliding Window fijo | Hecho | Hecho | O(n) | O(1) | JS y TS |
+| 7 | 009 | Palindrome Number | Inversión aritmética | Hecho | Hecho | O(d), d = dígitos | O(1) | JS y TS |
+| 8 | 121 | Best Time to Buy and Sell Stock | Mínimo y beneficio acumulados | Hecho | Hecho | O(n) | O(1) | JS y TS |
+| 9 | 217 | Contains Duplicate | Set / early return | Hecho | Hecho | O(n) promedio | O(n) | JS y TS |
+| 10 | 206 | Reverse Linked List | Referencias / iteración | Hecho | Hecho | O(n) | O(1) | JS y TS |
+| 11 | 876 | Middle of the Linked List | Slow/Fast Pointers | Hecho | Hecho | O(n) | O(1) | JS y TS |
+| 12 | 141 | Linked List Cycle | Floyd / identidad de referencias | Hecho | Hecho | O(n) | O(1) | JS y TS |
+| 13 | 509 | Fibonacci Number | Recursión / memoización / Bottom-Up | Recursión y memoización | Memoización y Bottom-Up | O(n) iterativo | O(1) iterativo | JS y TS |
+| 14 | 070 | Climbing Stairs | Memoización / Bottom-Up | Memoización y Bottom-Up | Memoización hecha; iterativa pendiente | O(n) iterativo | O(1) iterativo | JS y TS |
+| 15 | 026 | Remove Duplicates from Sorted Array | Two Pointers / lectura y escritura | Hecho | Hecho | O(n) | O(1) | JS y TS |
+| 16 | 283 | Move Zeroes | Two Pointers / in-place | Hecho | Hecho | O(n) | O(1) | JS y TS |
+| 17 | 027 | Remove Element | Two Pointers / in-place | Hecho | Hecho | O(n) | O(1) | JS y TS |
+| 18 | 169 | Majority Element | Frequency Map / Boyer-Moore (TS) | Hecho | Hecho | O(n) | O(n) Map; O(1) Boyer-Moore | JS y TS |
+| 19 | 088 | Merge Sorted Array | Three Pointers / recorrido inverso | Hecho | Hecho | O(n + m) | O(1) | JS y TS |
+| 20 | 387 | First Unique Character in a String | Frequency Map / dos recorridos | Hecho | Hecho | O(n) promedio | O(1), alfabeto fijo | JS y TS |
+| 21 | 383 | Ransom Note | Frequency Map / consumir | Hecho | Hecho | O(n + m) promedio | O(1), alfabeto fijo | JS y TS |
+| 22 | 344 | Reverse String | Two Pointers / swap in-place | Hecho | Hecho | O(n) | O(1) | JS y TS |
+| 23 | 014 | Longest Common Prefix | Vertical Scanning | Hecho | Hecho | O(n × (m + 1)) * | O(m), salida | JS y TS |
+| 24 | 205 | Isomorphic Strings | Map + Set / correspondencia uno a uno | Hecho | Hecho | O(n) promedio | O(1), ASCII | JS y TS |
+| 25 | 392 | Is Subsequence | Two Pointers independientes | Hecho | Hecho | O(n) | O(1) | JS y TS |
+| 26 | 028 | Find the Index of the First Occurrence in a String | Brute Force String Matching | Hecho | Hecho | O(n × m) | O(1) | JS y TS |
+| 27 | 058 | Length of Last Word | Backward Traversal | Hecho | Hecho | O(n) | O(1) | JS y TS |
+| 28 | 151 | Reverse Words in a String (Medium) | Two Pointers / Backward Traversal | Hecho | Hecho | O(n) * | O(n) | JS y TS |
+| 29 | 003 | Longest Substring Without Repeating Characters (Medium) | Variable Sliding Window / Set | Hecho | Hecho | O(n) promedio | O(min(n, k)) | JS y TS |
+| 30 | 209 | Minimum Size Subarray Sum (Medium) | Variable Sliding Window / suma | Hecho | Hecho | O(n) | O(1) | JS y TS |
+| 31 | 1004 | Max Consecutive Ones III (Medium) | Variable Sliding Window / contador | Hecho | Hecho | O(n) | O(1) | JS y TS |
+| 32 | 904 | Fruit Into Baskets (Medium) | Variable Sliding Window / Frequency Map | Hecho | Hecho | O(n) promedio | O(1) | JS y TS |
 
-**Total: 14 ejercicios Easy resueltos en conversación, con al menos una solución correcta en JS y TS por problema.** De ellos, 5 tienen ambos archivos en el ZIP (10 archivos); los otros 9 están pendientes de verificar/guardar físicamente. Climbing Stairs conserva una variante iterativa TS pendiente. Las complejidades de la tabla corresponden a las variantes optimizadas trabajadas, no necesariamente a todas las versiones.
+**Total: 32 problemas completados en ambos lenguajes (27 Easy y 5 Medium); 64 archivos de solución presentes en GitHub.** Las complejidades corresponden a las variantes trabajadas; no necesariamente a todas las implementaciones guardadas. En #014, n es el número de palabras y m la longitud de la más corta. En #003, k es el tamaño del alfabeto. En #028, n y m son las longitudes de haystack y needle; la cota más precisa es O((n - m + 1) × m) si n ≥ m.
 
-## Último ejercicio — #070 Climbing Stairs
+\* En #014 y #151 se supone concatenación eficiente de strings. Si se copia todo el resultado acumulado cada vez, el coste puede ser cuadrático. Las cotas del recorrido y de las comparaciones son independientes de ese supuesto.
+
+## Variantes y repaso — #070 Climbing Stairs y #509 Fibonacci
 
 - JavaScript: memoización con `Map` y Bottom-Up con dos variables, correctos tras revisión lógica.
 - TypeScript: memoización con `Map<number, number>` y comprobación `cachedValue !== undefined`, correcta. Bottom-Up TS pendiente; aplazada por decisión del usuario, no es un bloqueo para continuar.
 - Casos base: `n = 0` y `n = 1` devuelven 1; la relación es `ways(n - 1) + ways(n - 2)`.
 - Memoización: O(n) tiempo promedio y O(n) espacio con caché inicialmente vacía; iterativa: O(n) tiempo, O(1) espacio.
-- Fibonacci (#509): recursión simple JS O(2^n) como cota superior y O(n) pila; memoización JS/TS O(n) promedio y O(n) espacio con caché vacía; Bottom-Up optimizado TS O(n) tiempo y O(1) espacio. No registrar una variante JS iterativa separada como verificada.
+- Fibonacci (#509): recursión simple JS O(2^n) como cota superior y O(n) pila; memoización JS/TS O(n) promedio y O(n) espacio con caché vacía; Bottom-Up optimizado TS O(n) tiempo y O(1) espacio. La variante JS iterativa no figura en el archivo guardado; no registrarla como verificada.
+
+## Último ejercicio completado — #904 Fruit Into Baskets (13-12-2026)
+
+- [JavaScript](02-medium/904-fruit-into-baskets/solution.js) y [TypeScript](02-medium/904-fruit-into-baskets/solution.ts).
+- Ventana consecutiva con como máximo dos tipos distintos; Map con frecuencias, no solo presencia.
+- Primero se actualiza/elimina la frecuencia del elemento saliente, después se incrementa `left`. El Map nunca tiene más de tres claves.
+- La versión TS usa `Map<number, number>`, `const`, `?? 0` al introducir una clave y `!` al recuperar una frecuencia que debe existir por la invariante de la ventana.
+- `Map.size > 2` no garantiza por sí solo que una clave concreta exista. La invariante sí: el Map contiene exactamente los tipos presentes y sus frecuencias. El operador `!` solo afecta al sistema de tipos; no valida en ejecución.
+- Tiempo O(n) esperado, espacio O(1).
 
 ## Conceptos aprendidos y practicados
 
@@ -46,6 +75,26 @@ Preparación gradual para pruebas técnicas. Resolver primero en JavaScript y de
 - Frequency Counter, Two Pointers, Stack, Binary Search, Sliding Window fijo, mínimo/máximo acumulado y operaciones aritméticas con dígitos.
 - Linked Lists: referencias a nodos, inversión iterativa, punteros lento/rápido, comparación por identidad y detección de ciclos.
 - Recursión: casos base, llamadas pendientes, retorno y Call Stack; memoización con caché compartida, repetición de subproblemas y Bottom-Up con espacio constante.
+
+- Two Pointers: lectura/escritura in-place (#026, #027, #283), merge desde el final (#088), subsecuencias (#392), intercambio (#344).
+- Strings: frecuencias, relaciones bidireccionales mediante Map + Set, recorrido vertical, búsqueda por desplazamiento `i + j` con límite `n - m`, recorrido inverso, delimitación y extracción de palabras.
+- Boyer-Moore: cancelación de candidatos con mayoría garantizada; si no está garantizada, hace falta verificar el candidato.
+- Sliding Window de tamaño fijo (#643) y variable (#003, #209, #1004, #904). Mantener una invariante y distinguir entre ventanas válidas e inválidas.
+
+| Problema | Estado de la ventana | Reducir cuando | Actualizar mejor resultado |
+|---|---|---|---|
+| #003 | Set de caracteres | Existe el carácter entrante | Después de restaurar validez |
+| #209 | Suma de positivos | Suma >= target | Antes de reducir (mínimo) |
+| #1004 | Contador de ceros | Ceros > k | Después de restaurar validez |
+| #904 | Map de frecuencias | Tipos distintos > 2 | Después de restaurar validez |
+
+## Objetivos de consolidación
+
+- Razonar primero qué representa cada variable y qué condición mantiene válida la ventana.
+- Trazar casos pequeños antes de programar; comprobar extremos, `>=` frente a `>`, y longitud inclusiva `right - left + 1`.
+- Procesar el elemento que sale antes de mover el puntero. Revisar qué operaciones pertenecen a cada condición.
+- Reforzar autonomía: resolver problemas sin conocer necesariamente el patrón; realizar repasos espaciados de ejercicios previos sin mostrar sus soluciones.
+- En #904 se implementó la mayor parte del algoritmo de forma autónoma tras discutir el razonamiento inicial. Seguir consolidando Sliding Window antes de introducir técnicas más avanzadas.
 
 ## Repaso futuro — Recursividad (PAUSADO, no consolidado)
 
@@ -63,9 +112,14 @@ Al retomar, reforzar:
 
 ## Ruta de continuación
 
-- Mantener nivel Easy. Continuar con un patrón iterativo diferente, sin recursión obligatoria. Sugerencia no iniciada: #026 Remove Duplicates from Sorted Array (Two Pointers / in-place). El siguiente problema concreto se puede adaptar a la preferencia del alumno.
-- Aplazar los árboles recursivos (#104, #226, #100) hasta el repaso futuro; no considerarlos iniciados.
-- Mantener la versión Bottom-Up TS de #070 como variante opcional pendiente, no como requisito inmediato.
+**Ejercicio 33 — [#1456 Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/) (Medium). Pendiente: todavía no hay un primer intento en JavaScript.**
+
+- Archivo previsto: `02-medium/1456-maximum-number-of-vowels-in-a-substring-of-given-length/solution.js`; posteriormente `solution.ts`.
+- Dado un string de letras inglesas minúsculas y un entero k válido, devolver el máximo número de vocales en una substring de longitud exactamente k. Vocales: a, e, i, o, u.
+- Ejemplos: `maxVowels("abciiidef", 3) → 3`, `maxVowels("aeiou", 2) → 2`, `maxVowels("rhythms", 4) → 0`, `maxVowels("a", 1) → 1`.
+- Objetivo O(n) tiempo, O(1) espacio; reforzar Fixed-Size Sliding Window (#643). Pedir razonamiento y primer intento sin revelar la solución. Después, TypeScript.
+- Tras consolidarlo, intercalar Two Pointers, Map/Set y repaso sin pistas de problemas anteriores; adaptar dificultad según desempeño. No exigir KMP ni árboles recursivos todavía.
+- Mantener la variante Bottom-Up TS de #070 como opcional pendiente; recursividad y árboles aplazados.
 
 ## Reglas al continuar
 
@@ -73,4 +127,4 @@ Al retomar, reforzar:
 2. Pedir primero solución JavaScript; después TypeScript, evaluando inferencia de tipos y claridad.
 3. Subir dificultad progresivamente; no confundir código correcto con dominio autónomo de un patrón.
 4. Documentar al terminar con Explanation, Time Complexity y Space Complexity en inglés y con botón de copiar.
-5. Actualizar esta tabla y `PROGRESO_PRACTICE.md`; separar siempre progreso conversacional de archivos verificados en ZIP.
+5. Actualizar esta tabla y `PROGRESO_PRACTICE.md`; separar siempre progreso conversacional, archivos verificados en GitHub y resultados de ejecución o aceptación en LeetCode.
