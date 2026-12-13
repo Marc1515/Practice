@@ -19,6 +19,10 @@ No se necesita terminar todos los patrones de este bloque para comenzar recursi�
 
 ---
 
+## Actualización de continuidad (13-12-2026)
+
+Este documento describe el bloque original y conserva sus incidencias y punto de retorno. La práctica posterior de LeetCode incluye Sliding Window fija y variable, complement lookup, punteros de lectura/escritura, Binary Search y Stack; consultar [registro de LeetCode](../Leetcode/README.md) antes de repetirlos como conceptos nuevos. El Bloque 4 sigue pausado tras el ejercicio 05; no se han añadido ejercicios aquí.
+
 ## 1. Cambio de enfoque respecto a los bloques anteriores
 
 La base previa incluye bucles, arrays, objetos de frecuencias, métodos, agrupaciones e índices para evitar búsquedas repetidas. Aquí se empieza a reconocer un **patrón reutilizable** y las condiciones que permiten aplicarlo.
