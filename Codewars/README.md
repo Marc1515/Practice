@@ -2,12 +2,12 @@
 
 ## Estado del material
 
-**La carpeta `Practice/Codewars/` y este README figuran en el ZIP revisado el 29-11-2026.** No contiene archivos de solución. No se han modificado soluciones.
+**La carpeta `Codewars/` y este README figuran en el listado inicial del repositorio (13-12-2026).** No se registran archivos de solución. No se han modificado soluciones.
 
 ## Ejercicio trabajado en la conversación
 
 - **Simple Pig Latin (5 kyu)** — completado en JavaScript durante la práctica conversacional, con versiones `for` y `map()`. Incluye movimiento de la primera letra al final, sufijo `ay` y conservación de signos de puntuación separados.
-- **Archivo dentro del ZIP:** no está presente. No considerar archivado en `Practice` hasta que se guarde.
+- **Archivo de solución:** no figura en el listado inicial del repositorio. No considerar archivado en `Practice` hasta que se guarde.
 - URL: https://www.codewars.com/kata/520b9d2ad5c005041100000f
 
 ## Organización propuesta
