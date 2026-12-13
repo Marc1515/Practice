@@ -47,38 +47,31 @@ Primer ejercicio pendiente: Bloque 8 — Ejercicio 5 — `useAuth.ts`, custom ho
 
 Consultar: [React/PROGRESO_REACT.md](React/PROGRESO_REACT.md).
 
-### LeetCode — foco actual (29-11-2026)
+### LeetCode — foco actual (13-12-2026)
 
-**Foco activo: preparación de entrevistas con algoritmos en JavaScript y TypeScript.** 14 problemas Easy resueltos en conversación, con al menos una solución correcta en ambos lenguajes; el ZIP solo contiene físicamente los 5 primeros (10 archivos). Los demás no están verificados en disco.
+**Foco activo: preparación de entrevistas con algoritmos en JavaScript y TypeScript.** 32 problemas completados tras revisión en conversación (27 Easy y 5 Medium); los 64 archivos de solución están presentes en GitHub. No equivale a una ejecución exhaustiva ni a una aceptación verificada por LeetCode.
 
-- #001 Two Sum — Map / complementos.
-- #020 Valid Parentheses — Stack (LIFO).
-- #125 Valid Palindrome — Two Pointers.
-- #242 Valid Anagram — Frequency Map.
-- #704 Binary Search — Intervalo left/right/mid.
-- #643 Maximum Average Subarray I — Sliding Window fijo.
-- #009 Palindrome Number — Inversión aritmética.
-- #121 Best Time to Buy and Sell Stock — Mínimo y beneficio acumulados.
-- #217 Contains Duplicate — Set / early return.
-- #206 Reverse Linked List — Referencias / iteración.
-- #876 Middle of the Linked List — Slow/Fast Pointers.
-- #141 Linked List Cycle — Floyd / identidad de referencias.
-- #509 Fibonacci Number — Recursión / memoización / Bottom-Up.
-- #070 Climbing Stairs — Memoización / Bottom-Up.
+Patrones trabajados: Hash Map, Set, Stack, Two Pointers, Binary Search, Sliding Window de tamaño fijo y variable, Linked Lists, recorrido inverso y vertical de strings, búsqueda de substrings, recursión, memoización y Bottom-Up.
 
-Último ejercicio: #070 Climbing Stairs. JS memoización e iterativa y TS memoización correctas; variante iterativa TS pendiente y aplazada. #509 Fibonacci incluye recursión, memoización y Bottom-Up optimizado.
+Último ejercicio: #904 Fruit Into Baskets (JS y TS). La versión TS utiliza Map<number, number>, const, ?? 0 y non-null assertion en la frecuencia saliente, garantizada por la invariante de la ventana.
 
-**Recursividad: repaso futuro, no consolidada.** El alumno pidió cambiar de tema. Reforzar Call Stack, variables locales, orden de ejecución y propagación de `return`, distinguiendo argumento de valor devuelto. La dificultad persiste en trazas con variables locales; no asumir dominio por soluciones correctas. Aplazar árboles recursivos.
+**Siguiente: ejercicio 33 — #1456 Maximum Number of Vowels in a Substring of Given Length (Medium), primer intento en JavaScript pendiente.** Consolidar Sliding Window de tamaño fijo; después continuar con TypeScript.
 
-Registro detallado: [Leetcode/README.md](Leetcode/README.md). Las carpetas `02-medium` y `03-hard` aún no contienen ejercicios.
+**Recursividad: repaso futuro, no consolidada.** Mantener la pausa. Reforzar Call Stack, variables locales, orden de ejecución y propagación de retornos, distinguiendo argumento de valor devuelto. Aplazar árboles recursivos; la variante Bottom-Up TS de #070 sigue pendiente como práctica opcional.
+
+Registro detallado: [Leetcode/README.md](Leetcode/README.md).
+
+### Testing
+
+Itinerario pausado mientras se priorizan algoritmos. Existen 9 pares de archivos de implementación y tests de fundamentos con Vitest; el último registrado es 09 — validatePassword. Consultar [Testing/PROGRESO_TESTING.md](Testing/PROGRESO_TESTING.md). No se ha ejecutado la suite en esta revisión documental.
 
 ### Codewars — estado
 
-Se resolvió *Simple Pig Latin* (5 kyu) en conversación con versiones `for` y `map()`, pero **el ZIP contiene la carpeta Codewars y su README, pero no archivos de solución**. Consultar [Codewars/README.md](Codewars/README.md).
+Se resolvió *Simple Pig Latin* (5 kyu) en conversación con versiones `for` y `map()`, pero **el listado inicial del repositorio contiene su README, pero no archivos de solución**. Consultar [Codewars/README.md](Codewars/README.md).
 
 ## Ruta de continuación
 
-Foco actual: LeetCode → otro problema Easy iterativo, sin recursión. Sugerencia no iniciada: #026 Remove Duplicates from Sorted Array (Two Pointers). Repaso de recursividad y variante Bottom-Up TS de #070 aplazados por ahora.
+Foco actual: LeetCode → ejercicio 33 (#1456), Fixed-Size Sliding Window, primer intento JavaScript pendiente. Continuar con ejercicios de consolidación y repaso sin pistas de patrones ya trabajados. No iniciar automáticamente nuevos bloques de otras tecnologías.
 
 React continúa pausado: cuando se retome, Bloque 8 → Context API → Ejercicio 5 → `useAuth.ts`. No cambiar el estado de sus bloques ya documentados.
 
@@ -86,11 +79,11 @@ Contexto del bloque: [React/BLOQUE_8_CONTEXT_API_CONTEXT.md](React/BLOQUE_8_CONT
 
 Planificación orientativa: [ROADMAP_FULLSTACK.md](ROADMAP_FULLSTACK.md).
 
-React era la tecnología que se estaba practicando tras pausar TypeScript y ahora también queda pausado. JavaScript y TypeScript conservan sus puntos de retorno y no deben considerarse reiniciados.
+React se practicó tras pausar TypeScript y permanece pausado. JavaScript y TypeScript conservan sus puntos de retorno y no deben considerarse reiniciados.
 
 ## Hitos recientes
 
-- LeetCode: 14 problemas Easy resueltos en conversación; Sliding Window, Set, Linked Lists, memoización y Bottom-Up trabajados desde la última revisión. Recursividad pendiente de consolidación; no bloquear la progresión actual.
+- LeetCode: 32 problemas (27 Easy, 5 Medium), JS y TS. Último #904; siguiente #1456. Mayor autonomía al construir ventanas variables y combinar estructuras de datos; reforzar el orden de las operaciones, el ámbito de las condiciones, los límites y la simulación de casos pequeños. Recursividad pendiente de consolidación.
 
 - React Bloque 1 completado: componentes, props, composición, listas y callbacks.
 - React Bloque 2 completado: estado local, formularios controlados, inmutabilidad, handlers genéricos y estado derivado.
@@ -107,6 +100,10 @@ React era la tecnología que se estaba practicando tras pausar TypeScript y ahor
 - Los patrones avanzados de refs quedan aplazados para más adelante.
 - La memoización no debe utilizarse por defecto: primero escribir código correcto y claro, y optimizar cuando exista una razón real o sea necesaria la estabilidad de referencias.
 - Continuación pendiente al retomar React: Bloque 8 — Ejercicio 5 — `useAuth.ts`. El hook seguro, Context con `undefined` y la detección de Provider ausente todavía no están implementados ni aprendidos.
+
+## Repositorio y continuidad
+
+La fuente de referencia actual es el repositorio GitHub `Marc1515/Practice` (rama `main`), no los ZIP históricos. Leer primero este documento y después el progreso del bloque activo. Las actualizaciones documentales se realizan en GitHub; antes de continuar localmente, sincronizar los cambios con Git. Mantener el código de las soluciones intacto salvo petición específica. El repositorio es público: evitar credenciales, datos personales o información de procesos de selección en la documentación.
 
 ## Jerarquía de documentación
 
