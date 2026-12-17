@@ -23,7 +23,7 @@ A personal learning repository focused on strengthening problem-solving skills, 
 
 ## Algorithm practice
 
-As of December 13, 2026, the repository contains JavaScript and TypeScript solutions for **32 LeetCode problems**: 27 Easy and 5 Medium.
+As of December 17, 2026, the repository contains JavaScript and TypeScript solutions for **35 LeetCode problems**: 27 Easy and 8 Medium.
 
 Patterns explored include hash maps, frequency counting, sets, stacks, binary search, two pointers, fixed-size and variable-size sliding windows, linked lists, recursion and memoization.
 

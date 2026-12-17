@@ -4,12 +4,12 @@
 
 Preparación gradual para pruebas técnicas. Resolver primero en JavaScript y después en TypeScript, priorizando comprensión del patrón, casos límite, legibilidad y complejidad. No entregar soluciones completas salvo petición explícita (`dame la respuesta`). Revisar cada intento con pistas progresivas; al completar, añadir explicación en inglés y Time/Space Complexity en un único comentario `/** ... */` copiable.
 
-## Estructura del repositorio (13-12-2026)
+## Estructura del repositorio (17-12-2026)
 
 - `01-easy/<id>-<slug>/solution.js` y `solution.ts`.
 - `02-medium/<id>-<slug>/solution.js` y `solution.ts`.
 - Identificadores originales de LeetCode, con ceros iniciales cuando corresponde.
-- Se han comprobado los 64 archivos de solución (32 problemas, JS y TS) en el primer commit de GitHub. Las soluciones se han revisado en conversación; la presencia de archivos no demuestra que todos se hayan ejecutado ni que hayan sido aceptados por LeetCode.
+- El repositorio contiene 70 archivos de solución (35 problemas, JS y TS). Las soluciones se han revisado en conversación; la presencia de archivos no demuestra que todos se hayan ejecutado ni que hayan sido aceptados por LeetCode.
 
 ## Progreso de ejercicios (orden de estudio)
 
@@ -47,8 +47,11 @@ Preparación gradual para pruebas técnicas. Resolver primero en JavaScript y de
 | 30 | 209 | Minimum Size Subarray Sum (Medium) | Variable Sliding Window / suma | Hecho | Hecho | O(n) | O(1) | JS y TS |
 | 31 | 1004 | Max Consecutive Ones III (Medium) | Variable Sliding Window / contador | Hecho | Hecho | O(n) | O(1) | JS y TS |
 | 32 | 904 | Fruit Into Baskets (Medium) | Variable Sliding Window / Frequency Map | Hecho | Hecho | O(n) promedio | O(1) | JS y TS |
+| 33 | 1456 | Maximum Number of Vowels in a Substring of Given Length (Medium) | Fixed Sliding Window | Hecho | Hecho | O(n) | O(1) | JS y TS |
+| 34 | 167 | Two Sum II - Input Array Is Sorted (Medium) | Two Pointers | Hecho | Hecho | O(n) | O(1) | JS y TS |
+| 35 | 049 | Group Anagrams (Medium) | Sorted keys / Map of arrays | Hecho | Hecho | O(n × (1 + k log(k + 1))) | O(n × (k + 1)) | JS y TS |
 
-**Total: 32 problemas completados en ambos lenguajes (27 Easy y 5 Medium); 64 archivos de solución presentes en GitHub.** Las complejidades corresponden a las variantes trabajadas; no necesariamente a todas las implementaciones guardadas. En #014, n es el número de palabras y m la longitud de la más corta. En #003, k es el tamaño del alfabeto. En #028, n y m son las longitudes de haystack y needle; la cota más precisa es O((n - m + 1) × m) si n ≥ m.
+**Total: 35 problemas completados en ambos lenguajes (27 Easy y 8 Medium); 70 archivos de solución presentes en GitHub.** Las complejidades corresponden a las variantes trabajadas; no necesariamente a todas las implementaciones guardadas. En #014, n es el número de palabras y m la longitud de la más corta. En #003, k es el tamaño del alfabeto. En #028, n y m son las longitudes de haystack y needle; la cota más precisa es O((n - m + 1) × m) si n ≥ m.
 
 \* En #014 y #151 se supone concatenación eficiente de strings. Si se copia todo el resultado acumulado cada vez, el coste puede ser cuadrático. Las cotas del recorrido y de las comparaciones son independientes de ese supuesto.
 
@@ -60,7 +63,7 @@ Preparación gradual para pruebas técnicas. Resolver primero en JavaScript y de
 - Memoización: O(n) tiempo promedio y O(n) espacio con caché inicialmente vacía; iterativa: O(n) tiempo, O(1) espacio.
 - Fibonacci (#509): recursión simple JS O(2^n) como cota superior y O(n) pila; memoización JS/TS O(n) promedio y O(n) espacio con caché vacía; Bottom-Up optimizado TS O(n) tiempo y O(1) espacio. La variante JS iterativa no figura en el archivo guardado; no registrarla como verificada.
 
-## Último ejercicio completado — #904 Fruit Into Baskets (13-12-2026)
+## Hito anterior — #904 Fruit Into Baskets (13-12-2026)
 
 - [JavaScript](02-medium/904-fruit-into-baskets/solution.js) y [TypeScript](02-medium/904-fruit-into-baskets/solution.ts).
 - Ventana consecutiva con como máximo dos tipos distintos; Map con frecuencias, no solo presencia.
@@ -68,6 +71,13 @@ Preparación gradual para pruebas técnicas. Resolver primero en JavaScript y de
 - La versión TS usa `Map<number, number>`, `const`, `?? 0` al introducir una clave y `!` al recuperar una frecuencia que debe existir por la invariante de la ventana.
 - `Map.size > 2` no garantiza por sí solo que una clave concreta exista. La invariante sí: el Map contiene exactamente los tipos presentes y sus frecuencias. El operador `!` solo afecta al sistema de tipos; no valida en ejecución.
 - Tiempo O(n) esperado, espacio O(1).
+
+## Últimos ejercicios completados (17-12-2026)
+
+- #1456: distinguió vocales consecutivas de vocales en una ventana de longitud k; corrigió el orden de evaluación y la retirada del carácter saliente.
+- #167: identificó Two Pointers sin pistas; reforzó límites, decisiones excluyentes y contrato de retorno TS mediante throw.
+- #049: necesitó pistas para generar claves ordenadas, agrupar arrays, distinguir push() de su retorno, mutar referencias y convertir iteradores. TS usa Map<string, string[]> y narrowing. En su complejidad n es el número de palabras y k su longitud máxima; se supone ordenación O(k log k) y operaciones Map esperadas constantes aparte del procesamiento de claves.
+- Aprobados por revisión lógica, sin ejecución de pruebas ni aceptación externa comprobada.
 
 ## Conceptos aprendidos y practicados
 
@@ -112,14 +122,7 @@ Al retomar, reforzar:
 
 ## Ruta de continuación
 
-**Ejercicio 33 — [#1456 Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/) (Medium). Pendiente: todavía no hay un primer intento en JavaScript.**
-
-- Archivo previsto: `02-medium/1456-maximum-number-of-vowels-in-a-substring-of-given-length/solution.js`; posteriormente `solution.ts`.
-- Dado un string de letras inglesas minúsculas y un entero k válido, devolver el máximo número de vocales en una substring de longitud exactamente k. Vocales: a, e, i, o, u.
-- Ejemplos: `maxVowels("abciiidef", 3) → 3`, `maxVowels("aeiou", 2) → 2`, `maxVowels("rhythms", 4) → 0`, `maxVowels("a", 1) → 1`.
-- Objetivo O(n) tiempo, O(1) espacio; reforzar Fixed-Size Sliding Window (#643). Pedir razonamiento y primer intento sin revelar la solución. Después, TypeScript.
-- Tras consolidarlo, intercalar Two Pointers, Map/Set y repaso sin pistas de problemas anteriores; adaptar dificultad según desempeño. No exigir KMP ni árboles recursivos todavía.
-- Mantener la variante Bottom-Up TS de #070 como opcional pendiente; recursividad y árboles aplazados.
+**Ejercicio 36 — por seleccionar.** Consolidar agrupación mediante Map, claves comunes, referencias, mutación frente a reasignación y retorno de métodos. Mantener dificultad similar, sin adelantar el patrón; primero JS y después TS. No introducir todavía la variante de 26 frecuencias de #049. Reforzar límites y orden de operaciones. Recursividad, árboles y variante Bottom-Up TS de #070 siguen aplazados.
 
 ## Reglas al continuar
 

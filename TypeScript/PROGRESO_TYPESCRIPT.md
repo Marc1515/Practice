@@ -26,7 +26,7 @@ Bloque 7 — TypeScript asíncrono y APIs: PAUSADO. Fase introductoria completad
 
 Quedan pendientes los guards reutilizables, predicates sobre `unknown[]`, validación HTTP genérica, helpers HTTP reutilizables, errores HTTP avanzados e integración en aplicaciones reales. La validación en ejecución del ejercicio 7 está realizada; el proceso estático completo todavía puede reforzarse. El [contexto del Bloque 7](BLOQUE_7_TYPESCRIPT_ASINCRONO_Y_APIS_CONTEXT.md) conserva los siete ejercicios, dificultades, complejidades y el punto de retorno.
 
-Después de pausar este itinerario se practicó React y, actualmente, LeetCode (32 problemas en JS y TS a 13-12-2026). Se han reforzado genéricos de Map y Set, interfaces de nodos, tipos de retorno, nullish coalescing y non-null assertion. En #904 se distinguió un valor por defecto de una garantía de existencia basada en la invariante del algoritmo; `!` no comprueba nada en ejecución. Consultar [Leetcode/README.md](../Leetcode/README.md). El Bloque 8 no se ha iniciado.
+Después de pausar este itinerario se practicó React y, actualmente, LeetCode (35 problemas en JS y TS a 17-12-2026). Se han reforzado genéricos de Map y Set, interfaces de nodos, tipos de retorno, nullish coalescing y non-null assertion. En #904 se distinguió un valor por defecto de una garantía de existencia basada en la invariante del algoritmo; `!` no comprueba nada en ejecución. Consultar [Leetcode/README.md](../Leetcode/README.md). En #167 se reforzó el contrato de retorno con throw y en #049 los genéricos de Map y narrowing. El Bloque 8 no se ha iniciado.
 
 ## Bloques
 
@@ -42,7 +42,7 @@ Después de pausar este itinerario se practicó React y, actualmente, LeetCode (
 
 ## Ruta activa
 
-Foco general activo: LeetCode; siguiente #1456. Punto de retorno de TypeScript conservado: Bloque 7 → TypeScript asíncrono y APIs → pausa tras el Ejercicio 7.
+Foco general activo: LeetCode; siguiente ejercicio 36, por seleccionar. Punto de retorno de TypeScript conservado: Bloque 7 → TypeScript asíncrono y APIs → pausa tras el Ejercicio 7.
 
 Contexto: [Bloque 7 — TypeScript asíncrono y APIs](BLOQUE_7_TYPESCRIPT_ASINCRONO_Y_APIS_CONTEXT.md).
 

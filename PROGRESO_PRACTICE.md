@@ -47,15 +47,15 @@ Primer ejercicio pendiente: Bloque 8 — Ejercicio 5 — `useAuth.ts`, custom ho
 
 Consultar: [React/PROGRESO_REACT.md](React/PROGRESO_REACT.md).
 
-### LeetCode — foco actual (13-12-2026)
+### LeetCode — foco actual (17-12-2026)
 
-**Foco activo: preparación de entrevistas con algoritmos en JavaScript y TypeScript.** 32 problemas completados tras revisión en conversación (27 Easy y 5 Medium); los 64 archivos de solución están presentes en GitHub. No equivale a una ejecución exhaustiva ni a una aceptación verificada por LeetCode.
+**Foco activo: preparación de entrevistas con algoritmos en JavaScript y TypeScript.** 35 problemas completados tras revisión en conversación (27 Easy y 8 Medium); los 70 archivos de solución están presentes en GitHub. No equivale a una ejecución exhaustiva ni a una aceptación verificada por LeetCode.
 
 Patrones trabajados: Hash Map, Set, Stack, Two Pointers, Binary Search, Sliding Window de tamaño fijo y variable, Linked Lists, recorrido inverso y vertical de strings, búsqueda de substrings, recursión, memoización y Bottom-Up.
 
-Último ejercicio: #904 Fruit Into Baskets (JS y TS). La versión TS utiliza Map<number, number>, const, ?? 0 y non-null assertion en la frecuencia saliente, garantizada por la invariante de la ventana.
+Último ejercicio: #049 Group Anagrams (JS y TS). Claves ordenadas, Map de arrays y mutación mediante push().
 
-**Siguiente: ejercicio 33 — #1456 Maximum Number of Vowels in a Substring of Given Length (Medium), primer intento en JavaScript pendiente.** Consolidar Sliding Window de tamaño fijo; después continuar con TypeScript.
+**Siguiente: ejercicio 36, por seleccionar.** Consolidar agrupación, referencias y retorno de métodos sin revelar el patrón.
 
 **Recursividad: repaso futuro, no consolidada.** Mantener la pausa. Reforzar Call Stack, variables locales, orden de ejecución y propagación de retornos, distinguiendo argumento de valor devuelto. Aplazar árboles recursivos; la variante Bottom-Up TS de #070 sigue pendiente como práctica opcional.
 
@@ -71,7 +71,7 @@ Se resolvió *Simple Pig Latin* (5 kyu) en conversación con versiones `for` y `
 
 ## Ruta de continuación
 
-Foco actual: LeetCode → ejercicio 33 (#1456), Fixed-Size Sliding Window, primer intento JavaScript pendiente. Continuar con ejercicios de consolidación y repaso sin pistas de patrones ya trabajados. No iniciar automáticamente nuevos bloques de otras tecnologías.
+Foco actual: LeetCode → ejercicio 36, por seleccionar. Consolidar agrupaciones y referencias; primero JS y después TS. Mantener las demás tecnologías pausadas.
 
 React continúa pausado: cuando se retome, Bloque 8 → Context API → Ejercicio 5 → `useAuth.ts`. No cambiar el estado de sus bloques ya documentados.
 
@@ -83,7 +83,7 @@ React se practicó tras pausar TypeScript y permanece pausado. JavaScript y Type
 
 ## Hitos recientes
 
-- LeetCode: 32 problemas (27 Easy, 5 Medium), JS y TS. Último #904; siguiente #1456. Mayor autonomía al construir ventanas variables y combinar estructuras de datos; reforzar el orden de las operaciones, el ámbito de las condiciones, los límites y la simulación de casos pequeños. Recursividad pendiente de consolidación.
+- LeetCode: 35 problemas (27 Easy, 8 Medium), JS y TS. #1456: reforzar validez y orden de la ventana; #167: Two Pointers identificado autónomamente, límites y contrato de retorno TS; #049: reforzar claves comunes, Map de arrays, referencias, mutación, retorno de push() e iteradores. Recursividad pendiente de consolidación.
 
 - React Bloque 1 completado: componentes, props, composición, listas y callbacks.
 - React Bloque 2 completado: estado local, formularios controlados, inmutabilidad, handlers genéricos y estado derivado.

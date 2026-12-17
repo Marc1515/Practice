@@ -8,7 +8,7 @@ La ruta es orientativa y puede modificarse según el progreso demostrado y las n
 
 ## Estado actual
 
-**Foco de práctica activo (13-12-2026): algoritmos de entrevistas mediante LeetCode, en JavaScript y TypeScript.** 32 problemas completados (27 Easy y 5 Medium), con 64 archivos de solución presentes en GitHub. Último: #904 Fruit Into Baskets. Siguiente: #1456 Maximum Number of Vowels in a Substring of Given Length, ejercicio 33, primer intento JS pendiente. Recursividad y variante iterativa TS de #070 aplazadas. Consultar [LeetCode](Leetcode/README.md) y [Progreso general](PROGRESO_PRACTICE.md).
+**Foco de práctica activo (17-12-2026): LeetCode en JavaScript y TypeScript.** 35 problemas completados (27 Easy y 8 Medium), 70 archivos de solución. Último: #049 Group Anagrams. Siguiente: ejercicio 36, por seleccionar. Recursividad y variante iterativa TS de #070 aplazadas. Consultar [LeetCode](Leetcode/README.md) y [Progreso general](PROGRESO_PRACTICE.md).
 
 La fase de React + TypeScript de este roadmap queda **pausada**, no cancelada. React se detuvo después del Ejercicio 4 del Bloque 8.
 
@@ -48,8 +48,8 @@ La práctica avanzada de custom hooks (`useDebounce`, `useFetchUser`, composici�
 
 ## Pista paralela — algoritmos y entrevistas
 
-- 32 problemas LeetCode en JS y TS. Patrones: Hash Map, Set, Two Pointers, Frequency Counting, Stack, Binary Search, Sliding Window fija y variable, Linked Lists, recorridos de strings, recursión, memoización y Bottom-Up.
-- Siguiente: #1456 (Medium), ventana fija. Consolidar patrones antes de subir dificultad; combinar nuevos ejercicios con repasos sin pistas de ejercicios previos. Reforzar invariantes, orden de actualización de punteros y detección de casos límite.
+- 35 problemas LeetCode en JS y TS. Patrones: Hash Map, Set, Two Pointers, Frequency Counting, Stack, Binary Search, Sliding Window fija y variable, Linked Lists, recorridos de strings, recursión, memoización y Bottom-Up.
+- Siguiente: ejercicio 36, por seleccionar; consolidar agrupaciones, claves comunes, referencias, mutación y retorno de métodos sin aumentar la dificultad.
 - Repaso futuro: Call Stack, variables locales, propagación de retornos y recursión ramificada. Aplazar árboles recursivos hasta reforzar estos conceptos; no exigir la variante iterativa TS de #070 ahora.
 - Codewars *Simple Pig Latin* practicado en conversación; el listado inicial del repositorio contiene su README, pero no soluciones.
 - Esta pista es paralela al roadmap Full Stack; **no implica que las fases de backend u otras tecnologías ya se hayan iniciado**.
